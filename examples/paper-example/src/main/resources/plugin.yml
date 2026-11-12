@@ -1,0 +1,13 @@
+name: CreatorCorePaperExample
+version: '${version}'
+main: creatorcore.example.paper.PaperExample
+api-version: '${minecraft}'
+commands:
+  creatorcore-example:
+    description: Shows the configured CreatorCore feedback message.
+    usage: /creatorcore-example [help|reload]
+permissions:
+  creatorcore.example.use:
+    default: op
+  creatorcore.example.reload:
+    default: op

@@ -1,0 +1,14 @@
+{
+    "schemaVersion": 1,
+    "id": "creatorcore_fabric",
+    "version": "${version}",
+    "name": "CreatorCore Fabric",
+    "environment": "server",
+    "license": "MIT",
+    "depends": {
+        "fabricloader": ">=${loader}",
+        "minecraft": "${minecraft}",
+        "java": ">=25",
+        "fabric-api": "*"
+    }
+}

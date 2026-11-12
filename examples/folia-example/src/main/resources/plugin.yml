@@ -1,0 +1,4 @@
+name: CreatorCoreFoliaExample
+version: '${version}'
+main: creatorcore.example.folia.FoliaExample
+api-version: '${minecraft}'

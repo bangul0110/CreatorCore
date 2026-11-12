@@ -1,0 +1,32 @@
+[versions]
+kotlin = "2.4.21"
+loom = "1.17.21"
+minecraft = "26.3"
+fabric-loader = "0.20.1"
+fabric-api = "0.166.0+26.3"
+paper = "26.3.build.249-stable"
+# PaperMC publishes only alpha Folia API builds for Minecraft 26.3.
+folia = "26.3.build.6-alpha"
+velocity = "4.3.1"
+adventure = "5.2.0"
+socketio-legacy = "1.0.2"
+org-json = "20260814"
+junit = "5.14.4"
+
+[libraries]
+kotlin-gradle-plugin = { module = "org.jetbrains.kotlin:kotlin-gradle-plugin", version.ref = "kotlin" }
+minecraft = { module = "com.mojang:minecraft", version.ref = "minecraft" }
+fabric-loader = { module = "net.fabricmc:fabric-loader", version.ref = "fabric-loader" }
+fabric-api = { module = "net.fabricmc.fabric-api:fabric-api", version.ref = "fabric-api" }
+paper-api = { module = "io.papermc.paper:paper-api", version.ref = "paper" }
+folia-api = { module = "dev.folia:folia-api", version.ref = "folia" }
+velocity-api = { module = "com.velocitypowered:velocity-api", version.ref = "velocity" }
+adventure-minimessage = { module = "net.kyori:adventure-text-minimessage", version.ref = "adventure" }
+socketio-legacy = { module = "io.socket:socket.io-client", version.ref = "socketio-legacy" }
+org-json = { module = "org.json:json", version.ref = "org-json" }
+junit-bom = { module = "org.junit:junit-bom", version.ref = "junit" }
+junit-jupiter = { module = "org.junit.jupiter:junit-jupiter" }
+junit-launcher = { module = "org.junit.platform:junit-platform-launcher" }
+
+[plugins]
+loom = { id = "net.fabricmc.fabric-loom", version.ref = "loom" }
